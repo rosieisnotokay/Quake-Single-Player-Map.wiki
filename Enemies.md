@@ -15,6 +15,8 @@ https://quake.fandom.com/wiki/Knight
 
 **Swarmer: A small, close range enemy with low hit points.**
 
+![IMG_0334](https://github.com/rosieisnotokay/Quake-Single-Player-Map/assets/115731900/8a69e4d1-1ef0-4dd7-9994-a5c4adc9b85e)
+
 For this enemy type,I plan on using zombies.
 https://quake.fandom.com/wiki/Zombie_(Q1)
 
