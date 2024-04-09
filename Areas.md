@@ -27,7 +27,18 @@ New weapon will be found here, a heavy enemy will be found in the courtyard alon
 
 # Great Hall
 ## Narrative 
+
+Blood scattered everywhere and the tables are abandoned with old moldy foods, what could have happened here?
+
 ## Gameplay
+
+A large room filled with enemies and a key to get into the chapel.
+
 # Chapel 
 ## Narrative 
+
+Where prayers were once heard but now ignored, the chapel is dingy and void of any holy life. 
+
 ## Gameplay
+
+Big final boss is here after unlocking the room. 
