@@ -1,4 +1,4 @@
-## **Ranged: An enemy that stands still and shoots at the player**
+## **Ranged:** An enemy that stands still and shoots at the player
 
 ![IMG_0331](https://github.com/rosieisnotokay/Quake-Single-Player-Map/assets/115731900/6407aa02-138d-4a7a-aa68-10e2581303a2)
 
