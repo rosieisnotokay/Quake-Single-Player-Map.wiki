@@ -1,4 +1,4 @@
-# Playtest 3
+# Playtest 2
 
 My project is not fully finished, I created a more "visual" map than a game design map. I'll still be taking into consideration responses that critique the map on more of a design level. 
 
